@@ -43,7 +43,7 @@ welldone-clinic-mvp/
 ### 1. Clone and install dependencies
 
 ```bash
-git clone https://github.com/codecopss/welldone-clinic-mvp.git
+git clone https://github.com/codecopss/welldone-clinic.git
 cd welldone-clinic-mvp
 npm install
 ```
