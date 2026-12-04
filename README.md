@@ -19,7 +19,7 @@ A clean, lightweight web application for clinic front-desk staff to manage daily
 ## Project Structure
 
 ```text
-welldone-clinic-mvp/
+welldone-clinic/
 ├── src/
 │   ├── components/
 │   │   ├── AppointmentForm.jsx   # New patient booking form
@@ -44,7 +44,7 @@ welldone-clinic-mvp/
 
 ```bash
 git clone https://github.com/codecopss/welldone-clinic.git
-cd welldone-clinic-mvp
+cd welldone-clinic
 npm install
 ```
 
